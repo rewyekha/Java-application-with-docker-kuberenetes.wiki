@@ -1,5 +1,3 @@
-# Tutorial: Java-application-with-docker-kuberenetes
-
 This project represents a basic e-commerce application built using **microservices**.
 The **Shopfront** acts as the user interface, displaying products by combining
 information from the **Product Catalogue** (product details) and the **Stock Manager**
