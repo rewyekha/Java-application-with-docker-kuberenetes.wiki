@@ -49,7 +49,7 @@ flowchart TD
 ## Chapters
 
 1. [Shopfront Microservice
-](01_shopfront_microservice_.md)
+](https://github.com/rewyekha/Java-application-with-docker-kuberenetes/wiki/Chapter-1:-Product-Catalogue-Microservice)
 2. [Product Catalogue Microservice
 ](02_product_catalogue_microservice_.md)
 3. [Stock Manager Microservice
